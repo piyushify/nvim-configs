@@ -1,1 +1,1 @@
-My neovim configs
+My neovim configs kept in ~/.config/nvim folder
